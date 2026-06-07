@@ -1,11 +1,69 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-  <meta charset="UTF-8">
-  <title>DBDルール調査</title>
-</head>
-<body>
-  <h1>DBDルール調査アンケート</h1>
-  <p>大会ルール作成のための事前アンケートです。</p>
-</body>
-</html>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Yu Gothic", "Meiryo", sans-serif;
+  background: #0b0b0f;
+  color: #f2f2f2;
+}
+
+.container {
+  width: 100%;
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+h1 {
+  margin-bottom: 8px;
+  font-size: 26px;
+}
+
+.description {
+  color: #c9c9c9;
+  margin-bottom: 24px;
+}
+
+.card {
+  background: #17171f;
+  border: 1px solid #333340;
+  border-radius: 14px;
+  padding: 20px;
+}
+
+label {
+  display: block;
+  margin-top: 16px;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #444;
+  background: #0f0f15;
+  color: #fff;
+  font-size: 16px;
+}
+
+button {
+  width: 100%;
+  margin-top: 24px;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  background: #8b1e2d;
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #a72638;
+}

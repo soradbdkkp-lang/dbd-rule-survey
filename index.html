@@ -1,11 +1,73 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <title>DBDルール調査</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DBD大会ルール調査</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>DBDルール調査アンケート</h1>
-  <p>大会ルール作成のための事前アンケートです。</p>
+
+<div class="container">
+
+    <h1>DBD大会ルール調査</h1>
+
+    <p class="description">
+        大会ルール作成のためのアンケートです。
+    </p>
+
+    <div class="card">
+
+        <label>
+            名前（匿名可）
+        </label>
+        <input type="text" id="name">
+
+        <label>
+            チーム名（任意）
+        </label>
+        <input type="text" id="team">
+
+        <label>
+            大会参加経験
+        </label>
+        <select id="experience">
+            <option>なし</option>
+            <option>1～3回</option>
+            <option>4～9回</option>
+            <option>10回以上</option>
+        </select>
+
+        <label>
+            大会優勝経験
+        </label>
+        <select id="win">
+            <option>なし</option>
+            <option>1回</option>
+            <option>2回以上</option>
+        </select>
+
+        <label>
+            主な立場
+        </label>
+        <select id="role">
+            <option>キラー</option>
+            <option>サバイバー</option>
+            <option>兼任</option>
+            <option>運営</option>
+            <option>観戦・その他</option>
+        </select>
+
+        <button id="nextBtn">
+            次へ
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
 </body>
 </html>
